@@ -21,8 +21,8 @@ cc_firejail_make_args=''
 cc_firejail_profile_add=''
 
 cc_git_src_url="https://github.com/particl/particl-core.git"
-cc_git_src_branch="v0.19.2.23"
-cc_git_commit_id="79ac84858bc33717ec572807f566acbc43dccd0e"
+cc_git_src_branch="v23.2.12.0"
+cc_git_commit_id="7ec3f3c13429bb50424f873ba99637a9d972bd00"
 
 cc_command_pre_depends='
 filepath="depends/packages/bdb.mk" &&
