@@ -8,9 +8,9 @@ cc_git_branch="v6.4.7"
 cc_git_commit_id="c56574a86d5ca2127efe6c0118efbe334a5c1970"
 cc_git_build_bin_file_dir="build"
 
-cc_download_url_x86_64="https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-ubuntu-24_04-x86_64.deb"
-cc_download_sha512sum_x86_64="4ce824fab17594a745cd533b1fa47a263c49087edacaa9cd17d7e70e4a13e104f7486bc05802f4f158cdd7f0f44b50d85423fe65f3e4c2f63ff79b0dfc8d933a"
-cc_download_sha256sum_x86_64="486b9f0aad6866262655217cc7872b0867d4fce1a07a243c77a17fee1b30efc6"
+cc_download_url_x86_64="https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-ubuntu-24_04-x86_64.deb"
+cc_download_sha512sum_x86_64="ee3ea5784671491d83ab6671fa2761a65b90f62bf701cc9910decd9fb22315072d20f1ef23d7e6957b0724dacbc62ed05d82ef8ce52dae2ff23d1a869f7bdce7"
+cc_download_sha256sum_x86_64="403905ba82d092a807e8f8ed87efbb75740d084be2c77ef80116f8cab4ea7a51"
 
 cc_download_extracted_bin_files_dir="/opt/simplex/"
 
