@@ -993,13 +993,13 @@ cli_script_data=${cli_script_data}"
 screen -drS ${gssn} -X screen -t '${gswt}'
 sleep 0.1
 screen -S ${gssn} -p '${gswt}' -X stuff 'cd ~/dexsetup/stakecubecoin/\n'
-screen -S ${gssn} -p '${gswt}' -X stuff './firejail.stakecubecoin.wallet_scc_dex.d.bin.sh'
+screen -S ${gssn} -p '${gswt}' -X stuff './firejail.scc.wallet_scc_dex.d.bin.sh'
 "
 gui_script_data=${gui_script_data}"
 screen -drS ${gssn} -X screen -t '${gswt}'
 sleep 0.1
 screen -S ${gssn} -p '${gswt}' -X stuff 'cd ~/dexsetup/stakecubecoin/\n'
-screen -S ${gssn} -p '${gswt}' -X stuff './firejail.stakecubecoin.wallet_scc_dex.qt.bin.sh'
+screen -S ${gssn} -p '${gswt}' -X stuff './firejail.scc.wallet_scc_dex.qt.bin.sh'
 "
 
 gswt='scc_dex_cli'
@@ -1007,13 +1007,13 @@ cli_script_data=${cli_script_data}"
 screen -drS ${gssn} -X screen -t '${gswt}'
 sleep 0.1
 screen -S ${gssn} -p '${gswt}' -X stuff 'cd ~/dexsetup/stakecubecoin/\n'
-screen -S ${gssn} -p '${gswt}' -X stuff './firejail.stakecubecoin.wallet_scc_dex.cli.bin.sh\n'
+screen -S ${gssn} -p '${gswt}' -X stuff './firejail.scc.wallet_scc_dex.cli.bin.sh\n'
 "
 gui_script_data=${gui_script_data}"
 screen -drS ${gssn} -X screen -t '${gswt}'
 sleep 0.1
 screen -S ${gssn} -p '${gswt}' -X stuff 'cd ~/dexsetup/stakecubecoin/\n'
-screen -S ${gssn} -p '${gswt}' -X stuff './firejail.stakecubecoin.wallet_scc_dex.cli.bin.sh\n'
+screen -S ${gssn} -p '${gswt}' -X stuff './firejail.scc.wallet_scc_dex.cli.bin.sh\n'
 "
 stop_script_data=${stop_script_data}"
 screen -S ${gssn} -p \"${gswt}\" -X stuff '^C'
