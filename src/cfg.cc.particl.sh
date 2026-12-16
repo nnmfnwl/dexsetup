@@ -12,6 +12,20 @@ cc_chain_dir_path_default="~/.particl"
 cc_wallet_name_default="wallet_part_dex"
 cc_conf_name_default="particl.conf"
 
+cc_download_url_x86_64="https://github.com/particl/particl-core/releases/download/v23.2.13.1/particl-23.2.13.1-x86_64-linux-gnu.tar.gz"
+cc_download_sha512sum_x86_64="5854332c514a1874005e311e82c8440789b048e7b3fa4f637d9fc6ca6eabea65910d809b454de8ccfece16faa818df626f8a5914a72272882e578d664a17c388"
+cc_download_sha256sum_x86_64="3b56e041b3fe5db75efe44b702214849036536b3c3a8317b00ec3a65f5a6ab34"
+
+cc_download_url_i686=""
+cc_download_sha512sum_i686=""
+
+cc_download_url_arm=""
+cc_download_sha512sum_arm=""
+
+cc_download_url_aarch64=""
+cc_download_sha512sum_aarch64=""
+
+cc_download_extracted_bin_files_dir="particl-23.2.13.1/bin"
 
 export CC=clang
 export CXX=clang++
@@ -98,6 +112,7 @@ listenonion=0
 onlynet=ipv6
 onlynet=ipv4=multi
 onlynet=onion=multi
+
 onion=127.0.0.1:9050
 bind=127.0.0.1
 bantime=180
@@ -147,4 +162,10 @@ cc_cli_add=(
 
 'unlock.staking.only'
 './cli walletpassphrase \"\$(read -sp pwd:\  undo; echo \$undo;undo=)\" 9999999999 true'
+
+'addnode.onetry.auto'
+'./cli addnode "[2001:470:7c:c2::4962]:51738" onetry
+./cli addnode ":51738" onetry
+
+'
 )
